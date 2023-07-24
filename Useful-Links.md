@@ -1,1 +1,1 @@
-Google JS code style conventions: https://google.github.io/styleguide/jsguide.html
+### Google JavaScript Style Guide: https://google.github.io/styleguide/jsguide.html
